@@ -1,6 +1,6 @@
 # ArquiReforma
 
-Landing page moderna para una empresa de arquitectura y reformas. Desarrollada con React, TypeScript, Tailwind CSS y Vite.
+Landing page moderna para una empresa de arquitectura y reformas. Desarrollada con React, TypeScript, Tailwind CSS y Vite. Puede visitar el sitio desplegado en [arquireforma.netlify.app](arquireforma.netlify.app)
 
 ## 📋 Descripción
 
